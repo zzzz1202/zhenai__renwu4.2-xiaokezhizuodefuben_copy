@@ -1,0 +1,29 @@
+$schema: Slideshow
+
+幻灯片:
+  标题: 开篇
+  
+  背景颜色: 白
+
+  # 插入动图
+  内容:
+    - 图文:
+        图片: https://static.cleword.cn/uploads/1a9915c1/MnshT22ww0oMOsBCkNw1l.gif
+        文本: |
+          ## 欢迎来到
+          ### 「 XXXXXXXXXXX」
+          点击屏幕进入下一页
+  
+    # 三人介绍- 为什么要投资？
+    - 图片: https://static.cleword.cn/uploads/1a9915c1/9Ajpse_ZRMTmCoGmmyBFS.png
+        
+        
+    # 有哪些投资门路？
+    
+    - 图片: https://static.cleword.cn/uploads/1a9915c1/tzlr1tCtEWWgZUDCwxKM4.png
+    
+    # 如何更好地投资？
+    
+    - 图片: https://static.cleword.cn/uploads/1a9915c1/_0Hga302v-n0PueXWwBKN.png
+        
+    - 跳转: 01课程导入

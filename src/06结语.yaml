@@ -1,0 +1,32 @@
+$schema: Dialog
+
+对话:
+  标题: 课程导入
+
+  人物列表:
+    - 姓名: 大付
+      地址: https://static.cleword.cn/uploads/1a9915c1/orvadlPd_uViXMiwYzQR0.png
+      
+    - 姓名: 阿花
+      地址: https://static.cleword.cn/uploads/1a9915c1/n9HZ9ljKRLJYk7mv0jkPY.png
+      方向: right
+      
+    - 姓名: 小沈
+      方向: right
+      地址: https://static.cleword.cn/uploads/1a9915c1/8rlbU6F8UZHM6_MHlxXgR.png
+
+   
+  内容:
+    - 发言: 
+        谁: 大付
+        说: 
+        - 今天的学习就到此结束啦！下次咱们再聊～
+    - 单选:
+        选项:
+          - 下次见！
+        提问方头像: https://static.cleword.cn/uploads/1a9915c1/n9HZ9ljKRLJYk7mv0jkPY.png
+    - 撒花: 
+    
+    - 调用: 07再见
+    
+    - End:

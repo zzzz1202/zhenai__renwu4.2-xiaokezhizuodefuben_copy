@@ -1,0 +1,82 @@
+$schema: Dialog
+
+对话:
+  标题: 课程导入
+
+  人物列表:
+    - 姓名: 大付
+      地址: https://static.cleword.cn/uploads/1a9915c1/orvadlPd_uViXMiwYzQR0.png
+      
+    - 姓名: 阿花
+      地址: https://static.cleword.cn/uploads/1a9915c1/n9HZ9ljKRLJYk7mv0jkPY.png
+      方向: right
+      
+    - 姓名: 小沈
+      方向: right
+      地址: https://static.cleword.cn/uploads/1a9915c1/8rlbU6F8UZHM6_MHlxXgR.png
+
+   
+  内容:
+    - 发言: 
+        谁: 大付
+        说: 
+        - hi你好，我是大付，本节课的内容由我和我的两个好朋友一起为你呈现。点击下面头像，交个朋友吧！
+        
+    - Figures:
+      - avatar: https://static.cleword.cn/uploads/1a9915c1/orvadlPd_uViXMiwYzQR0.png
+        name: 大付
+        title: 5年+经验投资者
+        summary: 坚信时间的力量，在投资中成长
+        details: |
+        
+      - avatar: https://static.cleword.cn/uploads/1a9915c1/n9HZ9ljKRLJYk7mv0jkPY.png
+        name: 阿花
+        title: 喜欢听人推荐股票的投资新人
+        summary: 想要多赚钱来买买买！
+        details: |
+        
+      - avatar: https://static.cleword.cn/uploads/1a9915c1/8rlbU6F8UZHM6_MHlxXgR.png
+        name: 小沈
+        title: 一个朴实的打工人，存钱很厉害
+        summary: 希望找到最保险的投资方法。
+        details: |
+
+    
+    - 发言: 
+        谁: 大付
+        说: 
+        - 我的好朋友阿花和小沈，一个是刚踏入投资的新手，一个是从没有过投资经验的小白。
+        
+    - 发言: 
+        谁: 阿花
+        说:   
+        - 现在好像不买点基金都感觉自己out了，反正花钱买其他东西也是买，买基金也当作买东西吧，说不定还能赚点零花钱呢！
+        
+    - 发言: 
+        谁: 小沈
+        说: 
+        - 我可不像阿花那样随便花花花，而且我只是个普通的打工人，平常也没啥钱，哪里有财可理？还是好好存点钱，图个安心。
+    - 发言: 
+        谁: 大付
+        说: 
+        - emm……阿花和小沈你们这两种心态都不太对。
+        
+    - 发言: 
+        谁: 小沈
+        说: 
+        - 大付，你一直默默一个人理财投资，可别偷偷一个人富呀，赶紧把私货拿出来分享分享呗！
+        
+        
+    - 发言: 
+        谁: 大付
+        说:
+        - 哈哈，当然没问题！那我们就一起来聊聊投资这件事吧！
+    
+    - 单选:
+        选项:
+          - 去听听他们聊些什么～
+  
+          
+    - 跳转: 02目录
+
+

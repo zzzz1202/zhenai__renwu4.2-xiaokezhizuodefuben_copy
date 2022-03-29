@@ -1,0 +1,16 @@
+{
+  "name": "任务4.2-小课制作的副本的副本",
+  "description": "",
+  "version": "1.0.0",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://surfer-modelling.cleword.cn/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://surfer.cleword.cn/#/system"
+  },
+  "cover": "https://static.cleword.cn/uploads/1a9915c1/cKQ1Qn7bgRoTeLBzhkqi6.gif"
+}
